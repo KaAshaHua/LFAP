@@ -1,0 +1,80 @@
+name: Bug report
+description: Something in LPAP doesn't work as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please search existing issues first.
+        If this is a security problem, do not report it here. See [SECURITY.md](https://github.com/KaAshaHua/LPAP/blob/main/SECURITY.md).
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and short description of what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal code or command to reproduce
+      description: The smallest code or command that shows the problem. Include the dataset, model, flip rate, and random seed if they matter.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead. Include the full output or traceback if there is one.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: LPAP version or commit
+      description: For example the commit hash from `git rev-parse --short HEAD`.
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python and scikit-learn versions
+      placeholder: "Python 3.x.x, scikit-learn 1.x.x"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - Windows (WSL)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Anything else that might help.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this has not been reported
+          required: true
+        - label: I have read the Code of Conduct
+          required: true

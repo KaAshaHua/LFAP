@@ -1,0 +1,4 @@
+[submodule "libs/clipy"]
+	path = libs/clipy
+	url = https://github.com/Pipeshell/clipy.git
+	branch = main

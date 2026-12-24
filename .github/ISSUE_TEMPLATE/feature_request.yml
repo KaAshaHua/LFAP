@@ -1,0 +1,47 @@
+name: Feature or research idea
+description: Suggest a new attack, defense, model, dataset, or other change
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        LPAP has a focused research scope, so not every idea will fit.
+        Please open an issue and wait for a reply **before** writing a pull request.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or goal
+      description: What do you want to study or do, and what is missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How you imagine it working. Mention papers or methods it is based on, if any.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches, or how you work around it now.
+  - type: dropdown
+    id: contribute
+    attributes:
+      label: Would you like to implement it?
+      options:
+        - "Yes, once the idea is agreed"
+        - "No, I'm only suggesting it"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this has not been requested
+          required: true
+        - label: I have read the Code of Conduct
+          required: true
