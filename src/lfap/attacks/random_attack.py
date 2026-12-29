@@ -1,3 +1,4 @@
+import numpy as np 
 from ._base import _Attack
 
 class RandomAttack(_Attack):

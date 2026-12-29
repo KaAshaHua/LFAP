@@ -2,6 +2,9 @@ import abc
 import math
 import numpy as np
 
+SYMMETRIC_MODE = "symmetric"
+ASYMMETRIC_MODE = "asymmetric"
+
 class _Attack(abc.ABC):
   """
     Base class for all attacks.

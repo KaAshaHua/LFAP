@@ -1,4 +1,5 @@
-from ._base import _Attack
+import numpy as np 
+from ._base import _Attack, ASYMMETRIC_MODE
 
 class FocussedAttack(_Attack):
   """
